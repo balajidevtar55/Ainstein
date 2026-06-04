@@ -1,0 +1,64 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,400&display=swap');
+
+:root {
+  --bg:            #f7f7f5;
+  --bg-card:       #ffffff;
+  --bg-card-hover: #fafaf8;
+  --border:        #e8e8e4;
+  --border-bright: #d4d4cf;
+  --accent:        #4f6ef7;
+  --accent-light:  #eef1fe;
+  --accent-glow:   rgba(79, 110, 247, 0.12);
+  --accent-2:      #f76b4f;
+  --success:       #2db87b;
+  --success-dim:   rgba(45, 184, 123, 0.1);
+  --error:         #e5484d;
+  --error-dim:     rgba(229, 72, 77, 0.1);
+  --text-primary:  #1a1a1a;
+  --text-secondary:#4a4a4a;
+  --text-muted:    #9a9a94;
+  --font-display:  "Lora", Georgia, serif;
+  --font-body:     "Nunito", system-ui, sans-serif;
+  --radius:        14px;
+  --shadow:        0 2px 16px rgba(0, 0, 0, 0.06);
+  --shadow-md:     0 4px 24px rgba(0, 0, 0, 0.09);
+}
+
+html, body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-body);
+}
+
+input {
+  outline: none;
+  font-family: var(--font-body);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
